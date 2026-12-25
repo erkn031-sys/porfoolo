@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#F7F4F0" id="meta-theme-color" />
+    <meta
+      name="description"
+      content="Мобильный мини-сайт для записи, расчёта по квизу и приёма заказов в WhatsApp"
+    />
+    <title>LUMIÈRE — Онлайн-запись</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-viewport">
+      <div class="mobile-frame" id="mobile-frame">
+        <div id="showcase-mount"></div>
+        <main class="page-content" id="page-content"></main>
+        <footer class="site-footer" id="site-footer"></footer>
+      </div>
+      <div id="floating-mount"></div>
+      <div id="sheet-mount"></div>
+      <div id="debug-mount"></div>
+      <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

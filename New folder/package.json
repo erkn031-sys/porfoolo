@@ -1,0 +1,11 @@
+{
+  "name": "wa-lead-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first multi-niche mini-site with WhatsApp lead generation, cart, booking, quiz, UTM attribution, and optional webhook",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test tests/core.test.mjs"
+  }
+}
